@@ -18,7 +18,7 @@
     "prisma:studio": "prisma studio"
   },
   "dependencies": {
-    "@apollo/server": "^5.5.2",
+    "@apollo/server": "^5.5.4",
     "@as-integrations/express4": "^1.1.2",
     "@prisma/client": "^5.22.0",
     "cookie-parser": "^1.4.7",
@@ -27,7 +27,7 @@
     "express": "^4.22.3",
     "graphql": "^16.15.0",
     "graphql-tag": "^2.12.7",
-    "jose": "^6.2.17"
+    "jose": "^6.2.19"
   },
   "devDependencies": {
     "@types/cookie-parser": "^1.4.10",
@@ -37,7 +37,7 @@
     "prisma": "^5.22.0",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vitest": "^4.1.12"
   }
 }
